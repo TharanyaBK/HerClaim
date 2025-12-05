@@ -1,0 +1,17 @@
+<!-- verify.html -->
+<form>
+    Claim ID: <input id="id"><br>
+    Hash: <textarea id="hash"></textarea><br>
+    <button onclick="verify()">Verify</button>
+</form>
+<div id="result"></div>
+
+<script>
+    async function verify() {
+      const id = document.getElementById('id').value;
+      const hash = document.getElementById('hash').value;
+      const res = await fetch(`/api/verify?id=${id}&hash=${hash}`);
+      const data = await res.json();
+      document.getElementById('result').innerText = data.valid ? "VALID" : "FRAUD";
+    }
+</script>
