@@ -1,17 +1,90 @@
+#############################
+# Maven / Spring Boot
+#############################
 target/
-pom.xml.tag
-pom.xml.releaseBackup
-pom.xml.versionsBackup
-pom.xml.next
-release.properties
-dependency-reduced-pom.xml
-buildNumber.properties
+!target/classes/
+!target/generated-sources/
+!.mvn/wrapper/maven-wrapper.jar
 .mvn/timing.properties
-# https://maven.apache.org/wrapper/#usage-without-binary-jar
-.mvn/wrapper/maven-wrapper.jar
+mvnw
+mvnw.cmd
 
-# Eclipse m2e generated files
-# Eclipse Core
-.project
-# JDT-specific (Eclipse Java Development Tools)
-.classpath
+#############################
+# Java / JVM
+#############################
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.log
+hs_err_pid*
+replay_pid*
+
+#############################
+# Node / NPM / React / Hardhat
+#############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnp*
+.pnp.js
+.pnpm-debug.log
+
+# Hardhat artifacts
+artifacts/
+cache/
+typechain/
+coverage/
+coverage.json
+coverage-final.json
+
+# Next.js / Vite / Frameworks (safe)
+.next/
+dist/
+build/
+
+#############################
+# Environment / Secrets
+#############################
+.env
+.env.*
+!.env.example
+
+#############################
+# OS files
+#############################
+.DS_Store
+Thumbs.db
+
+#############################
+# IDE files
+#############################
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iws
+*.ipr
+*.iml
+
+# VSCode
+.vscode/
+*.code-workspace
+
+#############################
+# Logs
+#############################
+*.log
+logs/
+*.out
+
+#############################
+# Others
+#############################
+**/node_modules/
+**/target/
+**/.env
+**/.DS_Store

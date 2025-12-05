@@ -1,0 +1,23 @@
+# Java
+target/
+*.class
+*.jar
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# H2 DB
+*.db
+
+# PDFs
+pdfs/*.pdf
+
+# Blockchain
+blockchain/node_modules/
+blockchain/.env

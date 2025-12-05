@@ -1,0 +1,13 @@
+# Example local properties for running the app against a local Hardhat or Ganache node
+# Copy this file to src/main/resources/application-local.properties (or set the same properties
+# via environment variables / command line) and update the private key to one of the pre-funded
+# accounts printed when you start the local node.
+
+# Local RPC (Hardhat default)
+web3j.node=http://127.0.0.1:8545
+
+# Private key for a pre-funded local account (replace with one printed by the local node)
+web3j.private-key=REPLACE_WITH_LOCAL_NODE_PRIVATE_KEY
+
+# Example:
+# web3j.private-key=0x0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
